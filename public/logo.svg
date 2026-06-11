@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background with brand charcoal -->
+  <rect width="64" height="64" rx="10" fill="#2b2b2b"/>
+  <!-- Gold "V" lettermark, larger and bolder -->
+  <path
+    d="M8 13 L32 54 L56 13"
+    stroke="#C49A5A"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+</svg>
